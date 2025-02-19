@@ -3,6 +3,7 @@ Dr Tuxtter
 ***
 ## Fork Bomb
 > :(){ :|:& };:
+
 Se trata de un comando en Bash que consume en un instante todos los recursos de una PC gracias a que se llama recursivamente.
 ***
 ## Diagrama de flujo de implementación de servidor Web
