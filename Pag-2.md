@@ -1,4 +1,4 @@
-#Clase del 24/02/2025
+# Clase del 24/02/2025
 ## Diagrama de Instalación de sistema MariaDB con aplicaciones Wordpress y Load Balancers
 
 ![image](https://github.com/user-attachments/assets/dbb8d248-3141-48d6-a8af-08dd7b0008e4)
